@@ -7,6 +7,9 @@ body {
 .explain {
     border: 40px solid #f195bc;
     background-color: #feeff3;
+    color: #F2B0CD;
+    margin: 20px;
+    padding: 20px;
 }
 
 .exandnav {
@@ -14,5 +17,23 @@ body {
     justify-content: row;
     margin: 20px;
     padding: 20px;
+}
+
+.addme {
+    background-color: #f195bc;
+    color: #FEEFF3;
+    margin: 20px;
+    padding: 20px;
+}
+
+.favitem {
+    background-color: #f195bc;
+    color: #FEEFF3;
+    margin: 20px;
+    padding: 20px;
+}
+
+.item {
+    background-color: #FEEFF3;
 }
 
